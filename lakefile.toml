@@ -1,0 +1,16 @@
+name = "lake-toml-minimal-example"
+version = "0.1.0"
+defaultTargets = ["lake-toml-minimal-example"]
+
+# This usage matches the usage described in https://lean-lang.org/doc/reference/latest/Build-Tools-and-Distribution/Lake/#Lake___Dependency-git,
+# but it is flagged as an incorrect type
+[[require]]
+name = "aeneas"
+git = { url = "https://github.com/AeneasVerif/aeneas", subDir = "backends/lean" }
+
+[[lean_lib]]
+name = "LakeTomlMinimalExample"
+
+[[lean_exe]]
+name = "lake-toml-minimal-example"
+root = "Main"
